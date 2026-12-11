@@ -33,7 +33,7 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
     implementation("org.ton:ton-kotlin:0.1.1")
     implementation("io.github.microutils:kotlin-logging-jvm:3.0.4")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.4.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("org.mapstruct:mapstruct:1.5.3.Final")
     implementation("org.springdoc:springdoc-openapi-ui:1.6.14")
     implementation("org.springdoc:springdoc-openapi-kotlin:1.7.0")
